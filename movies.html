@@ -40,11 +40,55 @@
                     <button class="btn__menu btn__menu--close" onclick="closeMenu()">
                         <i class="fa-solid fa-times" aria-hidden="true"></i>
                     </button>
+                    <ul class="menu__links">
+                        <li class="menu__list">
+                            <a href="#" class="menu__list" onclick="closeMenu()">Home</a>
+                        </li>
+                        <li class="menu__list">
+                            <a href="#" class="menu__list" onclick="closeMenu()">Contact</a>
+                        </li>
+                        <li class="menu__list">
+                            <a href="#" class="menu__list" onclick="closeMenu()">Movies</a>
+                        </li>
+                    </ul>
                   </div>
                 </div>
             </nav>
+            <div class="movies__search--container">
+                <div class="movies__search--row">
+                    <h1 class="section__title search__label">
+                        " Find Any "
+                        <span class="red">Movie</span>
+                        " or "
+                        <span class="red">Show</span>
+                    </h1>
+                    <form class="search-bar__wrapper">
+                        <input type="text" placeholder="Search by Title" class="search-bar">
+                        <button class="search__wrapper search__btn">
+                            <i class="fa-solid fa-magnifying-glass" aria-hidden="true">
+                                ::before
+                            </i>
+                        </button>
+                    </form>
+                </div>
+                <div class="header__overlay">
+                    ::after
+                </div>
+            </div>
         </div>
      </header>  
+    </section>
+    <section id="movies">
+        <div class="row results__header">
+            <h1 class="section__title">Movies</h1>
+         <select id="filter" onchange="filterMovies(filter)">
+            <option value disabled selected>Sort</option>
+            <option value="A-Z">A-Z</option>
+            <option value="Z-A">Z-A</option>
+            <option value="NEW_TO_OLD">Year, Newest to Oldest</option>
+            <option value="OLD_TO_NEW">Year, Oldest to Newest</option>
+         </select>   
+        </div>
     </section>
 </main>
     
