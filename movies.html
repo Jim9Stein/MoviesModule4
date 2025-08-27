@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 4 Movies</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+    <script src="https://kit.fontawesome.com/e20c89559c.js" crossorigin="anonymous"></script>
+    <style media="all" id="fa-v4-font-face"></style>
+    <style media="all" id="fa-v5-font-face"></style>
+    <style media="all" id="fa-v4-shims"></style>
+    <style media="all" id="fa-main"></style>
+</head>
+<body>
+<main>
+    <section>
+     <header class="movies__header">
+        <div class="container">
+            <nav>
+                <div class="row nav__row movies__nav--row">
+                  <figure class="nav__logo--wrapper">
+                    <img src="assets/logo--white.png" class="nav__logo nav__logo--white nav__logo-img">
+                  </figure>
+                  <ul class="nav__link--list">
+                    <li>
+                        <a href="#" class="nav__link">Home</a>
+                    </li>
+                    <li>
+                        <a href class="nav__link">Contact</a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav__link nav__link--primary">Movies</a>
+                    </li>
+                  </ul>
+                  <button class="btn__menu" onclick="openMenu()">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                  </button>
+                  <div class="menu__backdrop">
+                    <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+                        <i class="fa-solid fa-times" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+            </nav>
+        </div>
+     </header>  
+    </section>
+</main>
+    
+</body>
+</html>
