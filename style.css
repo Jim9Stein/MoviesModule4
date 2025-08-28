@@ -133,6 +133,14 @@ li {
     cursor: pointer;
 }
 
+.btn__menu--close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    padding: 8px;
+    color: #dfdee0;
+}
+
 .fa-bars {
     --fa: "\f0c9";
 }
@@ -141,10 +149,15 @@ li {
     -webkit-font-smoothing: antialiased;
     display: var(inline-block);
     font-size: normal;
+    font-variant: normal;
     line-height: 1;
     text-rendering: auto;
     font-family: "Font Awesome 6 Free";
     font-weight: 900;
+}
+
+.fa-times {
+    --fa: "\f00d";
 }
 
 button {
@@ -159,4 +172,71 @@ button {
     text-shadow: none;
     padding-block: 1px;
     padding-inline: 6px;
+}
+
+.menu__backdrop {
+    position: absolute;
+    background-color: #242424;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: all 300ms ease;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.menu__links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu__link {
+    color: #dfdee0;
+    font-size: 40px;
+    text-decoration: none;
+}
+
+.menu__list {
+    padding: 32px 0;
+}
+
+.movies__search--row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem;
+}
+
+.search__label {
+    text-align: center;
+    color: #dfdee0;
+    font-size: 32px;
+}
+
+:-webkit-any(article, aside, nav, section) h1 {
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+}
+
+h1 {
+    display: block;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+.red {
+    color: red;
+}
+
+.search-bar__wrapper {
+    
 }
